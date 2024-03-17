@@ -19,8 +19,7 @@ ml use /autofs/nccs-svm1_sw/crusher/amdsw/modules
 ml omniwatch/0.1.0
 
 # (1b) Enable data collectors and polling (60 sec interval)
-${OMNIWATCH_DIR}/omni_util.py --startexporters --use_pdsh
-${OMNIWATCH_DIR}/omni_util.py --startserver --interval 60
+${OMNIWATCH_DIR}/omni_util.py --start --interval 60 --use_pdsh
 
 # (2) Run your desired application(s) as normal
 srun ./a.out
