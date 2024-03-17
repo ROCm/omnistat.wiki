@@ -1,4 +1,8 @@
-The following highlights enablement of omniwatch monitoring in user-space on ORNL's Frontier or Crusher system.  Consider 
+The following highlights enablement of omniwatch monitoring in user-space on ORNL's Frontier or Crusher system.  The general steps demonstrated in the example SLURM job include the following:
+
+(1) enable omniwatch data collection prior to running your desired app
+(2) run analysis as usual
+(3) tear down the data collection
 
 ``` 
 #SBATCH -J omniwatch     
@@ -25,3 +29,21 @@ run_app
 # Tear-down data collection
 ${OMNIWATCH_DIR}/query.py --job ${SLURM_JOB_ID}
 ${OMNIWATCH_DIR}/omni_util.py --stop
+```
+
+If successful, the job stdout will include additional information for startup and teardown. Example output is shown below:
+
+Reading runtime-config from /autofs/nccs-svm1_sw/crusher/amdsw/omniwatch/0.1.0/omniwatch.config
+Saving SLURM job state locally to compute hosts...
+Launching exporters in parallel using pdsh
+Authentication succeeded with identity file /ccs/home/karls/.ssh/id_rsa
+Authentication succeeded with identity file /ccs/home/karls/.ssh/id_rsa
+Authentication succeeded with identity file /ccs/home/karls/.ssh/id_rsa
+Authentication succeeded with identity file /ccs/home/karls/.ssh/id_rsa
+Authentication succeeded with identity file /ccs/home/karls/.ssh/id_rsa
+Authentication succeeded with identity file /ccs/home/karls/.ssh/id_rsa
+
+Testing exporter availability
+128 of 128 exporters available
+User mode data collectors: SUCCESS
+```
