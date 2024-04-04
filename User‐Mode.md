@@ -63,3 +63,8 @@ In addition, prometheus data will be saved in the following location on the Lust
 
 `/lustre/orion/<project>/scratch/<user>/omniwatch`
 
+The output directory can be overridden with an environment variable:
+
+```
+export OMNIWATCH_PROMSERVER_DATADIR=<desired-data-dir>
+```
