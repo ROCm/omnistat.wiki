@@ -34,6 +34,7 @@ ${OMNIWATCH_DIR}/omni_util.py --stop
 
 If successful, the job stdout will include additional information for startup and teardown. Example summary information is highlighted below:
 
+```
 ----------------------------------------
 HPC Report Card for Job # 461334
 ----------------------------------------
