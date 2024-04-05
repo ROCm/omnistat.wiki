@@ -2,6 +2,7 @@ The following highlights enablement of omniwatch monitoring in user-space on ORN
 
 1. enable omniwatch data collection prior to running your desired app
 1. run analysis as usual
+1. summarize results (generate a local pdf highlighting measurements)
 1. tear down the data collection
 
 ``` 
@@ -24,8 +25,10 @@ ${OMNIWATCH_DIR}/omni_util.py --start --interval 60 --use_pdsh
 # (2) Run your desired application(s) as normal
 srun ./a.out
 
-# (3)Tear-down data collection
-${OMNIWATCH_DIR}/query.py --job ${SLURM_JOB_ID}
+# (3) Summarize data collection results
+${OMNIWATCH_DIR}/query.py --job ${SLURM_JOB_ID} --interval 60 --pdf omniwatch.${SLURM_JOB_ID}.pdf
+
+# (4)Tear-down data collection
 ${OMNIWATCH_DIR}/omni_util.py --stop
 ```
 
