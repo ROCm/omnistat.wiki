@@ -1,1 +1,1 @@
-Welcome to the omniwatch wiki!
+Welcome to the Omnistat wiki!
