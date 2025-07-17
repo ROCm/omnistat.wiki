@@ -1,4 +1,3 @@
-- [Home](Home)
 - Video Tutorials & Demos
   - [Local Job Dashboard](Local-Job-Dashboard)
   - [Hello World in Frontier](Hello-World)
