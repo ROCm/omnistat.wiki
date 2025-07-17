@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Video Tutorials & Demos](Video-Tutorials-&-Demos)
+- Video Tutorials & Demos
   - [Local Job Dashboard](Local-Job-Dashboard)
