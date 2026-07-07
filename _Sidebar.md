@@ -2,3 +2,4 @@
   - [Local Job Dashboard](Local-Job-Dashboard)
   - [Hello World in Frontier](Hello-World)
   - [External Data Push in Frontier](External-Push)
+  - [Agentic Analysis](Agentic-Analysis)
